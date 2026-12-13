@@ -1,0 +1,254 @@
+{
+  "nav": [
+    "Awal",
+    "Tentang",
+    "Minat",
+    "Perjalanan",
+    "Teknologi",
+    "Karya",
+    "Eksperimen",
+    "Keseharian",
+    "Masa depan",
+    "Catatan",
+    "Kontak"
+  ],
+  "ui": [
+    "Langsung ke konten",
+    "Daftar bab",
+    "Tutup",
+    "Sebelumnya",
+    "Berikutnya",
+    "Kembali ke atas",
+    "Gulir ke bawah",
+    "Bahasa",
+    "Jeda animasi",
+    "Lanjutkan animasi",
+    "Lihat proyek",
+    "Semua repositori",
+    "Buka repositori",
+    "Berkas sumber",
+    "Diagram proyek",
+    "Lihat foto",
+    "Galeri",
+    "Detail proyek",
+    "Saring foto",
+    "Pilih kategori"
+  ],
+  "title": "Mahasiswa Teknologi Informasi & Teknolog Kreatif",
+  "intro": "Aku Luthfi, atau biasa dipanggil Gete. Seorang mahasiswa Teknologi Informasi yang senang mengeksplorasi teknologi, kreativitas, dan kehidupan di luar layar.",
+  "cta": [
+    "Jelajahi duniaku",
+    "Kenali aku"
+  ],
+  "about": [
+    "Lebih dari",
+    "apa yang kubangun."
+  ],
+  "bio": [
+    "Namaku Gt. Muhammad Luthfi Kamil, tetapi kebanyakan orang memanggilku Luthfi atau Gete. Aku lahir pada 4 Juli 2005 dan saat ini tinggal di Banjarbaru, Kalimantan Selatan.",
+    "Aku sedang menempuh pendidikan Teknologi Informasi di Universitas Lambung Mangkurat. Di luar perkuliahan, aku senang mengulik AI, mencoba teknologi baru, membuat website untuk proyek pribadi, serta mengeksplorasi dunia videografi dan video editing.",
+    "Aku juga senang bepergian, menemukan tempat-tempat baru, dan memperhatikan hal-hal kecil yang menarik secara visual. Bagiku, inspirasi tidak selalu datang dari depan layar. Terkadang, ia datang dari perjalanan, sebuah desain yang menarik, atau secangkir kopi di tempat yang belum kukunjungi."
+  ],
+  "facts": [
+    "Panggilan",
+    "Usia",
+    "Domisili",
+    "Universitas",
+    "Fakultas",
+    "Program studi",
+    "Angkatan",
+    "tahun",
+    "Kalimantan Selatan",
+    "Fakultas Teknik",
+    "Teknologi Informasi"
+  ],
+  "motto": [
+    "Rasa ingin tahu itu alami.",
+    "Kreativitas adalah pilihanku."
+  ],
+  "curious": [
+    "Hal-hal yang membuatku",
+    "penasaran."
+  ],
+  "topics": [
+    "Kecerdasan Buatan",
+    "Cerita Visual",
+    "Pengembangan Kreatif",
+    "Eksplorasi"
+  ],
+  "reasons": [
+    "Mengulik cara AI bekerja dan bagaimana teknologi ini dapat membantu menciptakan sesuatu.",
+    "Menemukan cara menyampaikan cerita melalui gambar, video, komposisi, dan editing.",
+    "Membuat website sebagai ruang untuk bereksperimen dengan ide, teknologi, dan desain.",
+    "Menemukan perspektif baru melalui perjalanan dan pengalaman sehari-hari."
+  ],
+  "journey": [
+    "Perjalanan",
+    "sejauh ini."
+  ],
+  "dates": [
+    "Sekolah",
+    "Kini"
+  ],
+  "events": [
+    "4 Juli",
+    "Sekolah menengah",
+    "Universitas Lambung Mangkurat",
+    "Himpunan Mahasiswa Teknologi Informasi (HMTI)",
+    "PKKMB Teknologi Informasi",
+    "LKMM-PD Teknologi Informasi",
+    "Belajar mandiri"
+  ],
+  "history": [
+    "Hari kelahiranku.",
+    "Aku lulus dari SMAN 7 Banjarmasin.",
+    "Aku mulai kuliah di Program Studi Teknologi Informasi, Fakultas Teknik.",
+    "Aku menjadi Anggota 3 PSDM pada periode 2024–2025.",
+    "Aku menjadi penanggung jawab program kaderisasi PKKMB Teknologi Informasi 2025.",
+    "Aku menjadi penanggung jawab program LKMM-PD Teknologi Informasi 2025.",
+    "Saat ini aku tidak aktif di organisasi mana pun. Aku fokus pada kuliah, eksplorasi teknologi, proyek kreatif, dan pengembangan diri."
+  ],
+  "toolkit": [
+    "Teknologi yang",
+    "kugunakan."
+  ],
+  "categories": [
+    "Bahasa pemrograman & skrip",
+    "Web & aplikasi seluler",
+    "Data & intelijen bisnis",
+    "Server, DevOps & alat bantu",
+    "AI & otomasi",
+    "Pengembangan kreatif"
+  ],
+  "uses": [
+    "Bahasa pemrograman, markah, dan skrip yang kupelajari untuk membuat antarmuka, mengolah data, dan mengotomatiskan tugas.",
+    "Kerangka kerja yang kucoba untuk menghubungkan logika aplikasi dengan tampilan yang digunakan orang.",
+    "Alat dan konsep yang kupelajari untuk menata data dan mengubah hasil kueri menjadi laporan visual.",
+    "Eksplorasiku seputar lingkungan pengembangan, penerapan aplikasi, jaringan, dan desain.",
+    "Model, asisten, dan teknik yang sedang kupelajari untuk menghubungkan alat dan menguji ide.",
+    "Alat yang kugunakan atau kucoba untuk mempelajari desain antarmuka, tipografi, dan gerak."
+  ],
+  "work": [
+    "Karya",
+    "pilihan."
+  ],
+  "workIntro": "Sebagian besar proyekku berawal dari keinginan untuk mencoba sesuatu, memahami teknologi baru, atau menyelesaikan sebuah masalah. Setiap proyek menjadi kesempatan untuk belajar, bereksperimen, dan memperbaiki cara berpikirku.",
+  "context": [
+    "Tugas kuliah · Visualisasi data",
+    "Studi antarmuka Android",
+    "Aplikasi bantuan TI kampus",
+    "Tugas kelompok · Peminjaman ruang",
+    "Prototipe dasbor ekspor"
+  ],
+  "purpose": [
+    "Dasbor untuk menelusuri penjualan, kinerja mitra, dan demografi pelanggan.",
+    "Eksplorasi tampilan Android dari pemilihan lokasi hingga penilaian perjalanan.",
+    "Sistem tiket untuk mengikuti masalah TI di kampus dari laporan awal hingga penyelesaian.",
+    "Kalender bersama dan alur peminjaman ruang kampus.",
+    "Eksplorasi tampilan pesanan dan produk pada dasbor ekspor briket."
+  ],
+  "detail": [
+    "Versi Streamlit memisahkan laporan penjualan dari pemantauan ETL. Kalender transaksi membantu melihat aktivitas berdasarkan tanggal. Visualisasi React Bits di latar berjalan dalam bingkai terpisah.",
+    "Layar Compose mencakup konfirmasi, detail pesanan, percakapan dengan pengemudi, dan penilaian. Fokus studi ini adalah navigasi antarlayar. Proyek ini sebatas eksplorasi antarmuka.",
+    "Rute tiket menghubungkan penugasan teknisi, komentar, dan penyelesaian dalam satu laporan. Percakapan pun tetap tersimpan bersama masalah yang dibahas.",
+    "Aku ikut mengembangkan aplikasi ini bersama tim. Mahasiswa dapat melihat kalender, mengajukan peminjaman, dan memeriksa riwayatnya. Admin dapat menyetujui atau menolak permintaan.",
+    "Prototipe React ini menggunakan contoh pesanan, riwayat ekspor bulanan, dan spesifikasi produk. Datanya bersifat ilustratif. Mendirikan perusahaan sendiri masih menjadi impianku."
+  ],
+  "lab": [
+    "Ruang eksperimen AI",
+    "Bagaimana jika?",
+    "Selalu ada cara lain."
+  ],
+  "ai": [
+    "AI adalah salah satu bidang yang paling menarik bagiku saat ini. Aku senang mengulik berbagai model, mencoba alur kerja agen AI, menjalankan model lokal, dan mencari cara agar AI dapat membantu proses pengembangan serta kreativitas.",
+    "Bagian ini merupakan ruang untuk bereksperimen tanpa harus memiliki hasil yang sempurna."
+  ],
+  "labUI": [
+    "Dua eksperimen baru untuk situs ini. Keduanya berjalan lokal tanpa model AI.",
+    "Huruf variabel",
+    "Simulasi agen",
+    "Teks kamu",
+    "Bobot",
+    "Lebar",
+    "Atur ulang",
+    "Mulai",
+    "Langkah berikut",
+    "Revisi",
+    "Setujui",
+    "Tujuan",
+    "Rencana",
+    "Draf",
+    "Tinjauan",
+    "Selesai",
+    "Penasaran",
+    "Iterasi"
+  ],
+  "steps": [
+    "Tujuan — tulis deskripsi foto pantai yang aksesibel.",
+    "Perencana — catat subjek, suasana, dan cahaya. Hindari menebak lokasi.",
+    "Penulis — “Sehari di luar.”",
+    "Peninjau — bisakah pembaca membayangkan suasananya? Revisi untuk menambah detail atau setujui draf.",
+    "Deskripsi disetujui"
+  ],
+  "drafts": [
+    "Sehari di luar.",
+    "Luthfi di tepi laut.",
+    "Luthfi tersenyum memakai kacamata hitam di antara pepohonan dengan laut biru di belakangnya."
+  ],
+  "life": [
+    "Kehidupan",
+    "di luar layar."
+  ],
+  "outside": [
+    "Saat sedang tidak mengulik teknologi, aku senang bepergian, motoran, dan mencari tempat-tempat baru. Aku juga suka menjelajahi coffee shop dan mencoba berbagai kopi.",
+    "Ada kesenangan tersendiri ketika menemukan suasana baru, melihat sebuah tempat yang menarik, atau mengabadikan momen melalui kamera. Hal-hal sederhana seperti itulah yang membuatku terus ingin mengeksplorasi."
+  ],
+  "filters": [
+    "Semua",
+    "Perjalanan",
+    "Kopi",
+    "Temuan sehari-hari",
+    "Motoran",
+    "Videografi"
+  ],
+  "captions": [
+    "Luthfi berkemeja hitam dengan cahaya dari samping.",
+    "Luthfi duduk di bangku berlatar dinding gelap.",
+    "Mendongak ke arah air terjun.",
+    "Senyum di depan dinding.",
+    "Di bawah pohon kelapa di tepi pantai.",
+    "Di papan Bukit Batu Betabang.",
+    "Berhenti sejenak di bukit dengan kaus oranye.",
+    "Bersama rekan di LKMM-PD 2025.",
+    "Membaca lembar acara bersama di PKKMB TI 2025.",
+    "Di antara mahasiswa berjas kuning saat PKKMB.",
+    "Kacamata hitam dan cakrawala biru.",
+    "Berpose di depan spanduk LKMM-PD.",
+    "Secangkir kopi di bawah lampu gantung."
+  ],
+  "future": [
+    "Masa depan yang ingin kubangun",
+    "Aku ingin membangun",
+    "sesuatu yang lebih besar.",
+    "Briket · Ilustrasi konseptual"
+  ],
+  "vision": [
+    "Di masa depan, aku memiliki impian untuk membangun perusahaan ekspor briket dengan pabrik produksi milikku sendiri.",
+    "Meskipun saat ini aku sedang menempuh pendidikan di bidang teknologi, aku tidak ingin membatasi masa depanku hanya pada satu industri. Aku ingin terus belajar, memahami dunia bisnis, dan suatu hari membangun usaha yang memiliki nilai serta manfaat jangka panjang.",
+    "Perjalanan itu masih panjang, tetapi aku ingin menjalaninya dengan rasa ingin tahu yang sama seperti ketika aku mempelajari sesuatu yang baru."
+  ],
+  "note": [
+    "Sebuah catatan pribadi",
+    "Aku masih mencari jawaban.",
+    "Dan itu yang membuat perjalanan ini menarik.",
+    "Aku belum mengetahui semua jawaban. Masih banyak hal yang ingin kupelajari, tempat yang ingin kukunjungi, dan sesuatu yang ingin kubangun.",
+    "Mungkin justru di situlah menariknya perjalanan ini."
+  ],
+  "contact": [
+    "Mari terhubung",
+    "Percakapan yang baik bisa menjadi awal dari",
+    "sesuatu yang menarik.",
+    "Entah tentang teknologi, AI, desain, perjalanan, kopi, atau sebuah ide baru, aku selalu senang menemukan perspektif yang berbeda.",
+    "Dirancang dengan rasa ingin tahu."
+  ]
+}

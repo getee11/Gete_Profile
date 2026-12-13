@@ -1,0 +1,254 @@
+{
+  "nav": [
+    "Start",
+    "About",
+    "Interests",
+    "Journey",
+    "Toolkit",
+    "Work",
+    "Playground",
+    "Life",
+    "Future",
+    "Note",
+    "Connect"
+  ],
+  "ui": [
+    "Skip to content",
+    "Chapter index",
+    "Close",
+    "Previous",
+    "Next",
+    "Back to top",
+    "Scroll down",
+    "Language",
+    "Pause motion",
+    "Resume motion",
+    "View project",
+    "All repositories",
+    "Open repository",
+    "Source files",
+    "Project diagram",
+    "View photo",
+    "Gallery",
+    "Project details",
+    "Filter photographs",
+    "Choose a category"
+  ],
+  "title": "Information Technology Student & Creative Technologist",
+  "intro": "I'm Luthfi, also known as Gete. An Information Technology student exploring technology, creativity, and life beyond the screen.",
+  "cta": [
+    "Explore my world",
+    "Get to know me"
+  ],
+  "about": [
+    "More than",
+    "what I build."
+  ],
+  "bio": [
+    "My name is Gt. Muhammad Luthfi Kamil, but most people call me Luthfi or Gete. I was born on July 4, 2005, and currently live in Banjarbaru, South Kalimantan, Indonesia.",
+    "I'm studying Information Technology at Universitas Lambung Mangkurat. Outside my studies, I enjoy experimenting with AI, exploring emerging technologies, building websites for personal projects, and discovering the creative possibilities of videography and video editing.",
+    "I also love traveling, discovering new places, and noticing the little details that make something visually interesting. Inspiration doesn't always come from a screen. Sometimes, it comes from a journey, a thoughtful design, or a cup of coffee somewhere I've never been before."
+  ],
+  "facts": [
+    "Also known as",
+    "Age",
+    "Home",
+    "University",
+    "Faculty",
+    "Program",
+    "Intake",
+    "years",
+    "South Kalimantan",
+    "Faculty of Engineering",
+    "Information Technology"
+  ],
+  "motto": [
+    "Curious by nature.",
+    "Creative by choice."
+  ],
+  "curious": [
+    "Things that make me",
+    "curious."
+  ],
+  "topics": [
+    "Artificial Intelligence",
+    "Visual Storytelling",
+    "Creative Development",
+    "Exploration"
+  ],
+  "reasons": [
+    "Exploring how AI works and how it can help bring ideas to life.",
+    "Discovering ways to tell stories through imagery, video, composition, and editing.",
+    "Building websites as a space to experiment with ideas, technology, and design.",
+    "Finding new perspectives through travel and everyday experiences."
+  ],
+  "journey": [
+    "The journey",
+    "so far."
+  ],
+  "dates": [
+    "School",
+    "Present"
+  ],
+  "events": [
+    "July 4",
+    "High school",
+    "Universitas Lambung Mangkurat",
+    "Himpunan Mahasiswa Teknologi Informasi (HMTI)",
+    "PKKMB Teknologi Informasi",
+    "LKMM-PD Teknologi Informasi",
+    "Learning independently"
+  ],
+  "history": [
+    "The day I was born.",
+    "I graduated from SMAN 7 Banjarmasin.",
+    "I began studying Information Technology in the Faculty of Engineering.",
+    "I served as Anggota 3 PSDM for the 2024–2025 term.",
+    "I was responsible for the 2025 PKKMB Teknologi Informasi cadre development program (kaderisasi).",
+    "I was the person in charge of the 2025 LKMM-PD Teknologi Informasi program.",
+    "I'm currently not active in any organization. My time goes to studying, exploring technology, creative projects and personal growth."
+  ],
+  "toolkit": [
+    "My digital",
+    "toolkit."
+  ],
+  "categories": [
+    "Programming & scripting",
+    "Web & mobile",
+    "Data & business intelligence",
+    "Servers, DevOps & tools",
+    "AI & automation",
+    "Creative development"
+  ],
+  "uses": [
+    "Languages, markup and scripts I've explored for writing interfaces, querying data and automating tasks.",
+    "Frameworks I've tried for connecting application logic to the screens people use.",
+    "Tools and concepts I've explored for organizing data and turning queries into visual reports.",
+    "My experiments with development environments, deployment, networking and design.",
+    "Models, assistants and techniques I'm exploring for coordinating tools and testing ideas.",
+    "Tools I use or experiment with to study interface design, typography and motion."
+  ],
+  "work": [
+    "Selected",
+    "works."
+  ],
+  "workIntro": "Many of my projects begin with a desire to try something new, understand a technology, or solve a problem. Each project becomes an opportunity to learn, experiment, and refine the way I think.",
+  "context": [
+    "Coursework · Data visualization",
+    "Android interface study",
+    "Campus support application",
+    "Team coursework · Room booking",
+    "Export dashboard prototype"
+  ],
+  "purpose": [
+    "A dashboard for exploring sales, merchant performance and customer demographics.",
+    "An Android interface exploring the steps from choosing a location to rating a ride.",
+    "A ticket system for following a campus IT issue from the first report to resolution.",
+    "A shared calendar and a booking process for campus rooms.",
+    "A design exploration of how a briquette export dashboard could present orders and products."
+  ],
+  "detail": [
+    "The Streamlit version separates sales reports from the ETL monitor. A transaction calendar adds a way to look at activity by date. The background runs a React Bits visualization in an isolated frame.",
+    "Separate Compose screens cover confirmation, order details, driver chat and ratings. The focus is the navigation between screens. This is an interface study with no claim of an operating transport service.",
+    "Ticket routes bring technician assignment, comments and resolution together around one report. This keeps the conversation attached to the issue it concerns.",
+    "I worked with a team on this application. Students can consult a calendar, submit requests and review booking history. Administrators can approve or reject a request.",
+    "The React prototype uses sample orders, monthly export history and product specifications. It explores a business idea with illustrative data. I hope to start a company in the future."
+  ],
+  "lab": [
+    "The AI playground",
+    "What if?",
+    "There is always another way."
+  ],
+  "ai": [
+    "AI is one of the fields that fascinates me most right now. I enjoy exploring different models, experimenting with agentic workflows, running local models, and discovering how AI can support development and creative processes.",
+    "This is a space for experimentation, without the pressure of making everything perfect."
+  ],
+  "labUI": [
+    "Two experiments made for this site. Both run locally without an AI model.",
+    "Variable type",
+    "Agent simulation",
+    "Your text",
+    "Weight",
+    "Width",
+    "Reset",
+    "Start",
+    "Next step",
+    "Revise",
+    "Approve",
+    "Brief",
+    "Plan",
+    "Draft",
+    "Review",
+    "Done",
+    "Curiosity",
+    "Iteration"
+  ],
+  "steps": [
+    "Goal — write an accessible caption for the beach photograph.",
+    "Planner — list the visible subject, setting and light. Avoid guessing a location.",
+    "Writer — “A day outside.”",
+    "Reviewer — can someone picture the setting? Revise to add a visible detail, or accept the draft.",
+    "Approved caption"
+  ],
+  "drafts": [
+    "A day outside.",
+    "Luthfi by the sea.",
+    "Luthfi smiles in sunglasses between two trees, with blue water behind him."
+  ],
+  "life": [
+    "Beyond",
+    "the screen."
+  ],
+  "outside": [
+    "When I'm not exploring technology, I enjoy traveling, riding motorcycles, and discovering new places. I also love visiting coffee shops and trying different kinds of coffee.",
+    "There's something special about discovering a new atmosphere, finding a beautiful place, or capturing a moment through a camera. These simple experiences are what keep me curious."
+  ],
+  "filters": [
+    "All",
+    "Travel",
+    "Coffee",
+    "Everyday discoveries",
+    "Motorcycle",
+    "Videography"
+  ],
+  "captions": [
+    "Luthfi in a black shirt, lit from the side.",
+    "Luthfi sitting on a bench against a dark wall.",
+    "Looking up at the waterfall.",
+    "A smile in front of the wall.",
+    "Under the palms by the beach.",
+    "At the Bukit Batu Betabang sign.",
+    "A pause on the hill in an orange shirt.",
+    "With a colleague at LKMM-PD 2025.",
+    "Reading the program together at PKKMB TI 2025.",
+    "Among the students in yellow jackets at PKKMB.",
+    "Sunglasses and a blue horizon.",
+    "A portrait in front of the LKMM-PD banner.",
+    "A cup of coffee under the pendant lights."
+  ],
+  "future": [
+    "The future I'm building",
+    "I want to build",
+    "something bigger.",
+    "Briquettes · Concept illustration"
+  ],
+  "vision": [
+    "One of my long-term ambitions is to establish a briquette export company with my own manufacturing facility.",
+    "Although I'm currently studying technology, I don't want to limit my future to a single industry. I want to keep learning, understand the world of business, and eventually build something that creates lasting value.",
+    "There's still a long way to go, but I want to approach that journey with the same curiosity that drives me to learn something new."
+  ],
+  "note": [
+    "A personal note",
+    "I don't have it all figured out.",
+    "And that's what makes the journey interesting.",
+    "I don't have all the answers yet. There are still things I want to learn, places I want to visit, and ideas I want to bring to life.",
+    "Perhaps that's exactly what makes the journey interesting."
+  ],
+  "contact": [
+    "Let's connect",
+    "Good conversations can lead to",
+    "interesting things.",
+    "Whether it's about technology, AI, design, travel, coffee, or a new idea, I'm always interested in discovering a different perspective.",
+    "Designed with curiosity."
+  ]
+}
